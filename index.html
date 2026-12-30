@@ -87,6 +87,8 @@ h3{font-weight:800;font-size:18px;letter-spacing:.01em}
 .status.open i{background:#4fc06d;box-shadow:0 0 0 0 rgba(79,192,109,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(79,192,109,0)}100%{box-shadow:0 0 0 0 rgba(79,192,109,0)}}
 
+.notice{display:block;max-width:560px;margin:0 0 20px;padding:14px 18px;border-radius:10px;background:var(--orange);color:var(--kohle);font:700 16px/1.4 Inter,sans-serif}
+.notice[hidden]{display:none}
 /* Fakten-Leiste */
 .facts{background:var(--orange);color:var(--kohle)}
 .facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -194,7 +196,7 @@ footer nav a{text-decoration:none;color:#E6E2DC}footer nav a:hover{color:var(--o
 
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Schlemmergrill Engelsby","image":"https://www.schlemmergrillengelsby.de/img/f/dish-composition.webp","url":"https://www.schlemmergrillengelsby.de/","telephone":"+49 461 6066","servesCuisine":["Burger","Hähnchen","Imbiss"],"priceRange":"€","address":{"@type":"PostalAddress","streetAddress":"Beethovenstraße 2a","postalCode":"24943","addressLocality":"Flensburg","addressCountry":"DE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:30","closes":"21:00"}],"hasMenu":"https://www.schlemmergrillengelsby.de/#karte","sameAs":["https://www.instagram.com/schlemmergrillengelsby/","https://www.facebook.com/schlemmergrillengelsby/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Schlemmergrill Engelsby","image":"https://www.schlemmergrillengelsby.de/img/f/dish-composition.webp","url":"https://www.schlemmergrillengelsby.de/","telephone":"+49 461 6066","servesCuisine":["Burger","Hähnchen","Imbiss"],"priceRange":"€","address":{"@type":"PostalAddress","streetAddress":"Beethovenstraße 2a","postalCode":"24943","addressLocality":"Flensburg","addressCountry":"DE"},"specialOpeningHoursSpecification":[{"@type":"OpeningHoursSpecification","validFrom":"2026-12-30","validThrough":"2026-12-31","opens":"00:00","closes":"00:00"},{"@type":"OpeningHoursSpecification","validFrom":"2027-01-01","validThrough":"2027-01-01","opens":"14:00","closes":"21:00"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:30","closes":"21:00"}],"hasMenu":"https://www.schlemmergrillengelsby.de/#karte","sameAs":["https://www.instagram.com/schlemmergrillengelsby/","https://www.facebook.com/schlemmergrillengelsby/"]}</script>
 </head>
 <body>
 
@@ -216,6 +218,7 @@ footer nav a{text-decoration:none;color:#E6E2DC}footer nav a:hover{color:var(--o
 <section class="hero">
   <img src="img/hero.webp" alt="Hähnchen am Grillspieß im Schlemmergrill Engelsby" width="1600" height="900" fetchpriority="high">
   <div class="wrap">
+    <p class="notice" id="notice" hidden></p>
     <div class="status" id="status"><i></i><span>Täglich 11:30 – 21:00 Uhr</span></div>
     <h1>Frisch gegrillt. <em>In Engelsby</em> zu Hause.</h1>
     <p>Burger, Hähnchen, Pommes. Dazu Currywurst nach eigenem Rezept und Teller für den großen Hunger. Gemacht hier, nicht aufgewärmt.</p>
@@ -396,12 +399,23 @@ document.getElementById('prev').addEventListener('click',()=>step(-1));
 document.getElementById('next').addEventListener('click',()=>step(1));
 gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 
-const days=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
-let now;try{const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Berlin',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));now={d:['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday),m:(+p.hour%24)*60+(+p.minute)}}catch(e){const d=new Date();now={d:(d.getDay()+6)%7,m:d.getHours()*60+d.getMinutes()}}
-document.getElementById('hours').innerHTML=days.map((d,i)=>`<tr${i===now.d?' class="today"':''}><td>${d}${i===now.d?' (heute)':''}</td><td>11:30 – 21:00</td></tr>`).join('');
-const O=690,C=1260,st=document.getElementById('status');
-if(now.m>=O&&now.m<C){st.classList.add('open');st.querySelector('span').textContent='Jetzt geöffnet · bis 21:00 Uhr'}
-else st.querySelector('span').textContent=now.m<O?'Geschlossen · öffnet heute um 11:30 Uhr':'Geschlossen · morgen ab 11:30 Uhr';
+/* Öffnungszeiten. Sonderzeiten hier eintragen: Datum (JJJJ-MM-TT) -> null für geschlossen oder [öffnet, schließt] */
+const STD=['11:30','21:00'];
+const SPECIAL={'2026-12-30':null,'2026-12-31':null,'2027-01-01':['14:00','21:00']};
+const NOTICE={text:'Moin. Wir machen kurz Pause. Ab Freitag, 1. Januar, sind wir ab 14 Uhr wieder für dich da.',until:'2027-01-01 14:00'};
+const tag=['So','Mo','Di','Mi','Do','Fr','Sa'],tagL=['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
+const min=t=>{const[h,m]=t.split(':');return h*60+ +m};
+function berlin(ms){try{const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false,weekday:'short'}).formatToParts(new Date(ms)).map(x=>[x.type,x.value]));return{iso:`${p.year}-${p.month}-${p.day}`,wd:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m:(+p.hour%24)*60+ +p.minute,dm:`${p.day}.${p.month}.`}}catch(e){const d=new Date(ms),z=n=>String(n).padStart(2,'0');return{iso:`${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`,wd:d.getDay(),m:d.getHours()*60+d.getMinutes(),dm:`${z(d.getDate())}.${z(d.getMonth()+1)}.`}}}
+const sched=iso=>iso in SPECIAL?SPECIAL[iso]:STD;
+const nowMs=Date.now(),D=[...Array(8)].map((_,k)=>{const b=berlin(nowMs+k*864e5);return{...b,h:sched(b.iso),sp:b.iso in SPECIAL}});
+const now=D[0];
+document.getElementById('hours').innerHTML=D.slice(0,7).map((d,k)=>`<tr${k===0?' class="today"':''}><td>${d.sp?`${tag[d.wd]} ${d.dm}`:tagL[d.wd]}${k===0?' (heute)':''}</td><td>${d.h?`${d.h[0]} – ${d.h[1]}`:'geschlossen'}</td></tr>`).join('');
+const st=document.getElementById('status'),sp=st.querySelector('span');
+if(now.h&&now.m>=min(now.h[0])&&now.m<min(now.h[1])){st.classList.add('open');sp.textContent=`Jetzt geöffnet · bis ${now.h[1]} Uhr`}
+else{let k=now.h&&now.m<min(now.h[0])?0:1;while(k<D.length&&!D[k].h)k++;const n=D[k];
+  sp.textContent=!n?'Gerade geschlossen':k===0?`Geschlossen · öffnet heute um ${n.h[0]} Uhr`:k===1?`Geschlossen · morgen ab ${n.h[0]} Uhr`:`Geschlossen · wieder ab ${tagL[n.wd]}, ${n.dm} ${n.h[0]} Uhr`}
+const nb=document.getElementById('notice');
+if(nb&&NOTICE.text){const[u1,u2]=NOTICE.until.split(' ');if(now.iso<u1||(now.iso===u1&&now.m<min(u2))){nb.textContent=NOTICE.text;nb.hidden=false}}
 }
 </script>
 </body>
