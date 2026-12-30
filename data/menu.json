@@ -16,7 +16,7 @@
     {
      "name": "Chili-Cheese Burger",
      "preis": 800,
-     "text": "",
+     "text": "Zwei Pattys, doppelt Käse, Jalapeños und Chili-Cheese-Sauce.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "ACFGLMNO"
@@ -40,7 +40,7 @@
     {
      "name": "Frikadellenburger",
      "preis": 650,
-     "text": "",
+     "text": "Frikadelle mit Remoulade, Gurken und Röstzwiebeln.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "ACFGLMNO"
@@ -48,7 +48,7 @@
     {
      "name": "Veggie Smashburger",
      "preis": 800,
-     "text": "",
+     "text": "Pflanzliches Patty, gesmasht, mit Käse, Gurken und Zwiebeln.",
      "vegetarisch": true,
      "foto": "",
      "allergene": "ACFGLMNO"
@@ -72,7 +72,7 @@
     {
      "name": "Kids Burger",
      "preis": 500,
-     "text": "",
+     "text": "Ein Patty mit Käse. Die kleine Portion für Kinder.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "ACFGLMNO"
