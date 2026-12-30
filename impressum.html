@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum – Schlemmergrill Engelsby</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:900;font-display:swap;src:url(fonts/montserrat-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(fonts/montserrat-latin-800-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131311);--ink:light-dark(#131311,#F7F5F2);--grey:light-dark(#6E6962,#ABA59C);--line:light-dark(#E6E2DC,#33312C);--orange:#F75618}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+header img{height:58px;width:auto;display:block}
+header .dk{display:none}
+@media (prefers-color-scheme:dark){header .lt{display:none}header .dk{display:block}}
+.w{width:min(760px,100% - 40px);margin:0 auto}
+main{padding:48px 0 72px}
+h1{font:900 clamp(30px,5vw,42px)/1.05 Montserrat,sans-serif;text-transform:uppercase;letter-spacing:-.02em;margin:0}
+h1::after{content:"";display:block;width:84px;height:4px;border-radius:2px;background:var(--orange);margin:16px 0 32px}
+h2{font:800 17px/1.3 Montserrat,sans-serif;text-transform:uppercase;margin:36px 0 8px}
+p,li{max-width:68ch}
+a{color:inherit;text-underline-offset:2px}
+.back{font-weight:600;text-decoration:none}
+.back:hover{color:var(--orange)}
+.todo{background:#F0A818;color:#131311;padding:1px 6px;border-radius:4px;font-weight:600}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--grey);font-size:14px}
+footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header><div class="w"><a href="./" aria-label="Zur Startseite"><img class="lt" src="img/lockup.webp" alt="Schlemmergrill Engelsby" width="202" height="58"><img class="dk" src="img/lockup-white.webp" alt="" width="202" height="58"></a><a class="back" href="./">← Zur Startseite</a></div></header>
+<main><div class="w">
+<h1>Impressum</h1>
+<h2>Angaben gemäß § 5 DDG</h2>
+<p>Schlemmergrill GmbH<br>Beethovenstraße 2a<br>24943 Flensburg</p>
+<p>Vertreten durch die Geschäftsführer Julian Petersen und Torben Schmidt.</p>
+<h2>Kontakt</h2>
+<p>Telefon: 0461 6066<br>E-Mail: <a href="mailto:kontakt@schlemmergrillengelsby.de">kontakt@schlemmergrillengelsby.de</a></p>
+<h2>Registereintrag</h2>
+<p>Registergericht: Amtsgericht Flensburg<br>Registernummer: <span class="todo">HRB fehlt noch</span></p>
+<h2>Umsatzsteuer</h2>
+<p>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: <span class="todo">USt-IdNr. fehlt noch</span></p>
+<h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+<p>Julian Petersen, Anschrift wie oben.</p>
+<h2>Verbraucherstreitbeilegung</h2>
+<p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+<h2>Haftung für Inhalte und Links</h2>
+<p>Wir erstellen die Inhalte dieser Seite mit Sorgfalt. Für die Richtigkeit, Vollständigkeit und Aktualität übernehmen wir nur im Rahmen der gesetzlichen Vorschriften Gewähr. Preise und Angaben zu Allergenen können sich ändern; verbindlich ist die Auskunft im Laden.</p>
+<p>Diese Seite verlinkt auf Seiten anderer Anbieter, zum Beispiel zur Online-Bestellung. Für deren Inhalte ist der jeweilige Anbieter verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir den Link umgehend.</p>
+<h2>Urheberrecht</h2>
+<p>Texte, Fotos und Logo auf dieser Seite gehören der Schlemmergrill GmbH. Eine Verwendung außerhalb der Grenzen des Urheberrechts braucht unsere Zustimmung.</p>
+</div></main>
+<footer><div class="w"><span>© 2026 Schlemmergrill GmbH</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div></footer>
+</body>
+</html>
