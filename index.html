@@ -87,8 +87,8 @@ h3{font-weight:800;font-size:18px;letter-spacing:.01em}
 .status.open i{background:#4fc06d;box-shadow:0 0 0 0 rgba(79,192,109,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(79,192,109,0)}100%{box-shadow:0 0 0 0 rgba(79,192,109,0)}}
 
-.notice{display:block;max-width:560px;margin:0 0 20px;padding:14px 18px;border-radius:10px;background:var(--orange);color:var(--kohle);font:700 16px/1.4 Inter,sans-serif}
-.notice[hidden]{display:none}
+.hero .notice{display:block;max-width:560px;margin:0 0 20px;padding:14px 18px;border-radius:10px;background:var(--orange);color:var(--kohle);font:700 16px/1.4 Inter,sans-serif}
+.hero .notice[hidden]{display:none}
 /* Fakten-Leiste */
 .facts{background:var(--orange);color:var(--kohle)}
 .facts .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -415,7 +415,7 @@ if(now.h&&now.m>=min(now.h[0])&&now.m<min(now.h[1])){st.classList.add('open');sp
 else{let k=now.h&&now.m<min(now.h[0])?0:1;while(k<D.length&&!D[k].h)k++;const n=D[k];
   sp.textContent=!n?'Gerade geschlossen':k===0?`Geschlossen · öffnet heute um ${n.h[0]} Uhr`:k===1?`Geschlossen · morgen ab ${n.h[0]} Uhr`:`Geschlossen · wieder ab ${tagL[n.wd]}, ${n.dm} ${n.h[0]} Uhr`}
 const nb=document.getElementById('notice');
-if(nb&&NOTICE.text){const[u1,u2]=NOTICE.until.split(' ');if(now.iso<u1||(now.iso===u1&&now.m<min(u2))){nb.textContent=NOTICE.text;nb.hidden=false}}
+if(nb&&NOTICE.text){const[u1,u2]=NOTICE.until.split(' ');if(now.iso<u1||(now.iso===u1&&now.m<min(u2))){nb.textContent=NOTICE.text;nb.hidden=false;if(!st.classList.contains('open'))sp.textContent='Geschlossen.'}}
 }
 </script>
 </body>
