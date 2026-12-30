@@ -1,0 +1,113 @@
+# Schlemmergrill Engelsby
+
+> Imbiss in Flensburg-Engelsby (Schleswig-Holstein). Burger, Grillhähnchen, Currywurst, Schnitzel, Gyros-Teller, Snacks und Pommes. Frisch zubereitet, zum Mitnehmen, zum Abholen per Online-Bestellung oder als Lieferung über Lieferando.
+
+## Fakten
+- Name: Schlemmergrill Engelsby (Betreiber: Schlemmergrill GmbH)
+- Adresse: Beethovenstraße 2a, 24943 Flensburg, Deutschland
+- Telefon: 0461 6066
+- E-Mail: kontakt@schlemmergrillengelsby.de
+- Öffnungszeiten: täglich 11:30–21:00 Uhr (Sonderzeiten stehen auf der Website)
+- Online bestellen (Abholung, ohne Zusatzgebühren): https://www.foodbooking.com/api/fb/0gemk
+- Lieferung: https://www.lieferando.de/speisekarte/schlemmergrill-engelsby-flensburg
+- Instagram: https://www.instagram.com/schlemmergrillengelsby/
+- Website: https://www.schlemmergrillengelsby.de/
+
+## Besonderheiten
+- Grillhähnchen: Markengeflügel von deutschen Lieferanten, am Spieß gegrillt, 1150 g Frischgewicht pro Hähnchen. Halbes Hähnchen (½ Schlemmerhendl) 6,95 €.
+- Currywurst nach eigenem Rezept.
+- Vegetarisch: Veggie Smashburger sowie Beilagen.
+- Menü-Aufpreis zu Burgern, Würsten, Tellern und Snacks: Mini-Menü 3,50 €, Maxi-Menü 5,00 €.
+- Allergene: mögliche Allergene stehen in der Speisekarte auf der Website; verbindliche Auskunft gibt es im Laden.
+
+## Speisekarte (Preise in Euro)
+### Burger
+- Cheeseburger: 7,00 €
+- Chili-Cheese Burger: 8,00 €
+- Texasburger: 7,50 €
+- Big Schlemmer Burger: 10,00 €
+- Frikadellenburger: 6,50 €
+- Veggie Smashburger: 8,00 € (vegetarisch)
+- Crispy Chicken Burger: 7,50 €
+- Curry Chickenburger: 8,00 €
+- Kids Burger: 5,00 €
+
+### Wurst & Co.
+- Currywurst 120 g: 5,00 €
+- Currywurst XL 160 g: 6,50 €
+- Currywurst XL Spezial: 7,00 €
+- Bratwurst: 3,00 €
+- Dänischer Hot Dog: 4,00 €
+- Brat Hot Dog: 4,00 €
+- Frikadelle: 3,50 €
+
+### Teller
+- ½ Schlemmerhendl: 6,95 €
+- Schaschlikspieß: 5,50 €
+- Schnitzel Wiener Art: 8,00 €
+- Schnitzel Jäger Art: 9,50 €
+- Schnitzel Paprika Art: 9,50 €
+- Schnitzel Hollandaise: 9,50 €
+- Taxiteller: 13,00 €
+- Schlemmerteller: 14,00 €
+- Gyrosteller: 11,50 €
+- Gyros Pita: 7,50 €
+- Seelachs paniert mit Remoulade: 7,50 €
+- Picnic-Hähnchen: 3,00 €
+
+### Snacks
+- Chicken Bites, 5 Stück: 4,50 €
+- Chicken Crossies, 5 Stück: 4,50 €
+- Chicken Nuggets, 6 Stück: 4,00 €
+- Chicken Nuggets, 9 Stück: 5,50 €
+- Chili-Cheese-Nuggets, 5 Stück: 3,50 €
+- Honey Chicken Wings, 4 Stück: 6,00 €
+- Honey Chicken Wings, 8 Stück: 11,00 €
+
+### Beilagen
+- Pommes klein: 4,00 €
+- Pommes groß: 6,00 €
+- Chili-Cheese-Pommes: 6,50 €
+- Texas Potatoes: 3,00 €
+- Kroketten: 3,00 €
+- Bratkartoffeln: 6,00 €
+- Ofenkartoffel mit Tzatziki: 4,00 €
+- Rotkohl: 3,00 €
+- Kartoffelsalat: 4,00 €
+- Krautsalat: 2,50 €
+- Nudelsalat: 3,00 €
+- Feta-Käse: 2,50 €
+
+### Saucen
+- Ketchup: 1,00 €
+- Schlemmer-Mayo: 1,00 €
+- Remoulade: 1,00 €
+- Curry Mayonnaise: 2,00 €
+- Smokey Ranch Mayonnaise: 2,00 €
+- Trüffel Mayonnaise: 2,00 €
+- Chili-Cheese-Sauce: 2,00 €
+- Sauce Hollandaise: 2,00 €
+- Jägersauce: 3,00 €
+- Paprikasauce: 3,00 €
+- Tzatziki: 2,50 €
+
+### Getränke
+- Coca-Cola 0,33 l: 3,00 €
+- Coca-Cola light 0,33 l: 3,00 €
+- Coca-Cola Zero 0,33 l: 3,00 €
+- Fanta 0,33 l: 3,00 €
+- Sprite 0,33 l: 3,00 €
+- Mezzo Mix 0,33 l: 3,00 €
+- Viva con Agua 0,33 l: 3,00 €
+- Capri-Sun Orange: 1,00 €
+- Cocio: 3,50 €
+- Red Bull: 3,50 €
+- Flensburger Pilsener 0,33 l: 3,50 €
+- Flensburger Gold 0,33 l: 3,50 €
+- Flensburger Radler 0,33 l: 3,50 €
+- Flensburger Malzbier 0,33 l: 3,50 €
+
+## Seiten
+- [Startseite mit Speisekarte](https://www.schlemmergrillengelsby.de/)
+- [Impressum](https://www.schlemmergrillengelsby.de/impressum.html)
+- [Datenschutz](https://www.schlemmergrillengelsby.de/datenschutz.html)

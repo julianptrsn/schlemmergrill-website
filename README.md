@@ -7,8 +7,13 @@ Statische Website für www.schlemmergrillengelsby.de, ausgeliefert über GitHub 
 - `img/` – Logos und Produktfotos, `fonts/` – Montserrat und Inter (selbst gehostet, SIL OFL)
 
 ## Preise und Gerichte ändern
-Die Karte steht in `index.html` im Script-Block `const M={...}` (Preise in Cent).
-Allergene stehen direkt darüber in `const AL={...}`.
+Alle Gerichte, Preise (in Cent), Fotos und Allergene stehen in `data/menu.json`.
+Danach `python3 build.py` ausführen: Das schreibt Speisekarte, Klassiker, Galerie und die
+Menü-Daten für Google fest in `index.html` und aktualisiert `llms.txt` (für KI-Suchdienste).
+Text um die Karte herum für `llms.txt` steht in `llms.tpl.txt`.
+
+## Öffnungszeiten
+In `index.html`: `STD` (normale Zeiten), `SPECIAL` (Sonderzeiten je Datum), `NOTICE` (Hinweisbalken).
 
 ## Domain umstellen (noch nicht erledigt)
 1. Datei `CNAME` mit dem Inhalt `www.schlemmergrillengelsby.de` anlegen.

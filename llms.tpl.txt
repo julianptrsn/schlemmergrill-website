@@ -1,0 +1,29 @@
+# Schlemmergrill Engelsby
+
+> Imbiss in Flensburg-Engelsby (Schleswig-Holstein). Burger, Grillhähnchen, Currywurst, Schnitzel, Gyros-Teller, Snacks und Pommes. Frisch zubereitet, zum Mitnehmen, zum Abholen per Online-Bestellung oder als Lieferung über Lieferando.
+
+## Fakten
+- Name: Schlemmergrill Engelsby (Betreiber: Schlemmergrill GmbH)
+- Adresse: Beethovenstraße 2a, 24943 Flensburg, Deutschland
+- Telefon: 0461 6066
+- E-Mail: kontakt@schlemmergrillengelsby.de
+- Öffnungszeiten: täglich 11:30–21:00 Uhr (Sonderzeiten stehen auf der Website)
+- Online bestellen (Abholung, ohne Zusatzgebühren): https://www.foodbooking.com/api/fb/0gemk
+- Lieferung: https://www.lieferando.de/speisekarte/schlemmergrill-engelsby-flensburg
+- Instagram: https://www.instagram.com/schlemmergrillengelsby/
+- Website: https://www.schlemmergrillengelsby.de/
+
+## Besonderheiten
+- Grillhähnchen: Markengeflügel von deutschen Lieferanten, am Spieß gegrillt, 1150 g Frischgewicht pro Hähnchen. Halbes Hähnchen (½ Schlemmerhendl) 6,95 €.
+- Currywurst nach eigenem Rezept.
+- Vegetarisch: Veggie Smashburger sowie Beilagen.
+- Menü-Aufpreis zu Burgern, Würsten, Tellern und Snacks: Mini-Menü 3,50 €, Maxi-Menü 5,00 €.
+- Allergene: mögliche Allergene stehen in der Speisekarte auf der Website; verbindliche Auskunft gibt es im Laden.
+
+## Speisekarte (Preise in Euro)
+{{KARTE}}
+
+## Seiten
+- [Startseite mit Speisekarte](https://www.schlemmergrillengelsby.de/)
+- [Impressum](https://www.schlemmergrillengelsby.de/impressum.html)
+- [Datenschutz](https://www.schlemmergrillengelsby.de/datenschutz.html)

@@ -1,0 +1,725 @@
+{
+ "_hinweis": "Preise in Cent. Nach jeder Änderung: python3 build.py",
+ "kategorien": [
+  {
+   "name": "Burger",
+   "menue": true,
+   "gerichte": [
+    {
+     "name": "Cheeseburger",
+     "preis": 700,
+     "text": "Mit geschmolzenem Käse. Der Klassiker.",
+     "vegetarisch": false,
+     "foto": "cheeseburger",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Chili-Cheese Burger",
+     "preis": 800,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Texasburger",
+     "preis": 750,
+     "text": "Kräftig und herzhaft, mit geschmorten Zwiebeln.",
+     "vegetarisch": false,
+     "foto": "texasburger",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Big Schlemmer Burger",
+     "preis": 1000,
+     "text": "Für den richtig großen Hunger.",
+     "vegetarisch": false,
+     "foto": "big-schlemmerburger",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Frikadellenburger",
+     "preis": 650,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Veggie Smashburger",
+     "preis": 800,
+     "text": "",
+     "vegetarisch": true,
+     "foto": "",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Crispy Chicken Burger",
+     "preis": 750,
+     "text": "Knusprig paniertes Hähnchen, innen saftig.",
+     "vegetarisch": false,
+     "foto": "crispy-chickenburger",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Curry Chickenburger",
+     "preis": 800,
+     "text": "Grilled Chicken mit Curry.",
+     "vegetarisch": false,
+     "foto": "curry-chickenburger",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Kids Burger",
+     "preis": 500,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMNO"
+    }
+   ]
+  },
+  {
+   "name": "Wurst & Co.",
+   "menue": true,
+   "gerichte": [
+    {
+     "name": "Currywurst 120 g",
+     "preis": 500,
+     "text": "Nach eigenem Rezept, mit Currysauce.",
+     "vegetarisch": false,
+     "foto": "currywurst",
+     "allergene": "AFGLMO"
+    },
+    {
+     "name": "Currywurst XL 160 g",
+     "preis": 650,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "AFGLMO"
+    },
+    {
+     "name": "Currywurst XL Spezial",
+     "preis": 700,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Bratwurst",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "AFGLMO"
+    },
+    {
+     "name": "Dänischer Hot Dog",
+     "preis": 400,
+     "text": "Nach dänischer Art, mit original dänischen Zutaten.",
+     "vegetarisch": false,
+     "foto": "dansk-hotdog",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Brat Hot Dog",
+     "preis": 400,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Frikadelle",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLM"
+    }
+   ]
+  },
+  {
+   "name": "Teller",
+   "menue": true,
+   "gerichte": [
+    {
+     "name": "½ Schlemmerhendl",
+     "preis": 695,
+     "text": "Knusprig gegrilltes halbes Hähnchen.",
+     "vegetarisch": false,
+     "foto": "halv-haehnchen",
+     "allergene": "AFGLM"
+    },
+    {
+     "name": "Schaschlikspieß",
+     "preis": 550,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "AFGLMO"
+    },
+    {
+     "name": "Schnitzel Wiener Art",
+     "preis": 800,
+     "text": "Goldbraun paniert.",
+     "vegetarisch": false,
+     "foto": "schnitzel-wiener-art",
+     "allergene": "ACFGM"
+    },
+    {
+     "name": "Schnitzel Jäger Art",
+     "preis": 950,
+     "text": "Mit Pilz-Sahnesauce.",
+     "vegetarisch": false,
+     "foto": "schnitzel-jaeger-art",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Schnitzel Paprika Art",
+     "preis": 950,
+     "text": "Mit würziger Paprikasauce.",
+     "vegetarisch": false,
+     "foto": "schnitzel-zigeuner-art",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Schnitzel Hollandaise",
+     "preis": 950,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Taxiteller",
+     "preis": 1300,
+     "text": "Gyros und Currywurst auf einem Teller.",
+     "vegetarisch": false,
+     "foto": "taxiteller",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Schlemmerteller",
+     "preis": 1400,
+     "text": "Unser Teller für den großen Hunger.",
+     "vegetarisch": false,
+     "foto": "schlemmerteller",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Gyrosteller",
+     "preis": 1150,
+     "text": "Mit Pommes, Tzatziki, Zwiebeln und Krautsalat.",
+     "vegetarisch": false,
+     "foto": "gyrosteller",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Gyros Pita",
+     "preis": 750,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMNO"
+    },
+    {
+     "name": "Seelachs paniert mit Remoulade",
+     "preis": 750,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACDFGLM"
+    },
+    {
+     "name": "Picnic-Hähnchen",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "AFGLM"
+    }
+   ]
+  },
+  {
+   "name": "Snacks",
+   "menue": true,
+   "gerichte": [
+    {
+     "name": "Chicken Bites, 5 Stück",
+     "preis": 450,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLM"
+    },
+    {
+     "name": "Chicken Crossies, 5 Stück",
+     "preis": 450,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLM"
+    },
+    {
+     "name": "Chicken Nuggets, 6 Stück",
+     "preis": 400,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "chicken-nuggets",
+     "allergene": "ACFGLM"
+    },
+    {
+     "name": "Chicken Nuggets, 9 Stück",
+     "preis": 550,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "chicken-nuggets",
+     "allergene": "ACFGLM"
+    },
+    {
+     "name": "Chili-Cheese-Nuggets, 5 Stück",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLM"
+    },
+    {
+     "name": "Honey Chicken Wings, 4 Stück",
+     "preis": 600,
+     "text": "Mit Akazienhonig und Sesam.",
+     "vegetarisch": false,
+     "foto": "honey-chicken-wings",
+     "allergene": "AFGLMN"
+    },
+    {
+     "name": "Honey Chicken Wings, 8 Stück",
+     "preis": 1100,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "honey-chicken-wings",
+     "allergene": "AFGLMN"
+    }
+   ]
+  },
+  {
+   "name": "Beilagen",
+   "menue": false,
+   "gerichte": [
+    {
+     "name": "Pommes klein",
+     "preis": 400,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "pommes-frites",
+     "allergene": "AF"
+    },
+    {
+     "name": "Pommes groß",
+     "preis": 600,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "pommes-frites",
+     "allergene": "AF"
+    },
+    {
+     "name": "Chili-Cheese-Pommes",
+     "preis": 650,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Texas Potatoes",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "texas-potatoes",
+     "allergene": "AFLM"
+    },
+    {
+     "name": "Kroketten",
+     "preis": 300,
+     "text": "Sieben Stück.",
+     "vegetarisch": false,
+     "foto": "kroketten",
+     "allergene": "ACFGL"
+    },
+    {
+     "name": "Bratkartoffeln",
+     "preis": 600,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "AFGLM"
+    },
+    {
+     "name": "Ofenkartoffel mit Tzatziki",
+     "preis": 400,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "GLMO"
+    },
+    {
+     "name": "Rotkohl",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "LMO"
+    },
+    {
+     "name": "Kartoffelsalat",
+     "preis": 400,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "CFGLMO"
+    },
+    {
+     "name": "Krautsalat",
+     "preis": 250,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "CGLMO"
+    },
+    {
+     "name": "Nudelsalat",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "ACFGLMO"
+    },
+    {
+     "name": "Feta-Käse",
+     "preis": 250,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    }
+   ]
+  },
+  {
+   "name": "Saucen",
+   "menue": false,
+   "gerichte": [
+    {
+     "name": "Ketchup",
+     "preis": 100,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Schlemmer-Mayo",
+     "preis": 100,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Remoulade",
+     "preis": 100,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Curry Mayonnaise",
+     "preis": 200,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Smokey Ranch Mayonnaise",
+     "preis": 200,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Trüffel Mayonnaise",
+     "preis": 200,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Chili-Cheese-Sauce",
+     "preis": 200,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Sauce Hollandaise",
+     "preis": 200,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Jägersauce",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "AFGLMO"
+    },
+    {
+     "name": "Paprikasauce",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": "AFGLMO"
+    },
+    {
+     "name": "Tzatziki",
+     "preis": 250,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    }
+   ]
+  },
+  {
+   "name": "Getränke",
+   "menue": false,
+   "gerichte": [
+    {
+     "name": "Coca-Cola 0,33 l",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Coca-Cola light 0,33 l",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Coca-Cola Zero 0,33 l",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Fanta 0,33 l",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Sprite 0,33 l",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Mezzo Mix 0,33 l",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Viva con Agua 0,33 l",
+     "preis": 300,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Capri-Sun Orange",
+     "preis": 100,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Cocio",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Red Bull",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Flensburger Pilsener 0,33 l",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Flensburger Gold 0,33 l",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Flensburger Radler 0,33 l",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    },
+    {
+     "name": "Flensburger Malzbier 0,33 l",
+     "preis": 350,
+     "text": "",
+     "vegetarisch": false,
+     "foto": "",
+     "allergene": ""
+    }
+   ]
+  }
+ ],
+ "menues": {
+  "Mini-Menü": 350,
+  "Maxi-Menü": 500
+ },
+ "allergen_legende": {
+  "A": "Glutenhaltiges Getreide",
+  "C": "Eier",
+  "D": "Fisch",
+  "F": "Soja",
+  "G": "Milch",
+  "L": "Sellerie",
+  "M": "Senf",
+  "N": "Sesam",
+  "O": "Sulfite"
+ },
+ "klassiker": [
+  {
+   "name": "Big Schlemmer Burger",
+   "preis": 1000,
+   "text": "Unser Burger für den richtig großen Hunger. Großzügig und herzhaft.",
+   "foto": "big-schlemmerburger"
+  },
+  {
+   "name": "Currywurst",
+   "preis": 500,
+   "text": "Seit 40 Jahren nach eigenem Rezept. Mit würziger Currysauce, 120 g.",
+   "foto": "currywurst"
+  },
+  {
+   "name": "Taxiteller",
+   "preis": 1300,
+   "text": "Gyros mit Zwiebeln, Krautsalat und Tzatziki. Dazu Currywurst mit Pommes und Mayo.",
+   "foto": "taxiteller"
+  }
+ ],
+ "galerie": [
+  {
+   "name": "Cheeseburger",
+   "preis": 700,
+   "foto": "cheeseburger"
+  },
+  {
+   "name": "Texasburger",
+   "preis": 750,
+   "foto": "texasburger"
+  },
+  {
+   "name": "Crispy Chicken Burger",
+   "preis": 750,
+   "foto": "crispy-chickenburger"
+  },
+  {
+   "name": "Curry Chickenburger",
+   "preis": 800,
+   "foto": "curry-chickenburger"
+  },
+  {
+   "name": "Schlemmerteller",
+   "preis": 1400,
+   "foto": "schlemmerteller"
+  },
+  {
+   "name": "Gyrosteller",
+   "preis": 1150,
+   "foto": "gyrosteller"
+  },
+  {
+   "name": "Schnitzel Wiener Art",
+   "preis": 800,
+   "foto": "schnitzel-wiener-art"
+  },
+  {
+   "name": "Schnitzel Jäger Art",
+   "preis": 950,
+   "foto": "schnitzel-jaeger-art"
+  },
+  {
+   "name": "Honey Chicken Wings",
+   "preis": 600,
+   "foto": "honey-chicken-wings"
+  },
+  {
+   "name": "Dänischer Hot Dog",
+   "preis": 400,
+   "foto": "dansk-hotdog"
+  },
+  {
+   "name": "Chicken Nuggets",
+   "preis": 400,
+   "foto": "chicken-nuggets"
+  },
+  {
+   "name": "Kroketten",
+   "preis": 300,
+   "foto": "kroketten"
+  },
+  {
+   "name": "Texas Potatoes",
+   "preis": 300,
+   "foto": "texas-potatoes"
+  }
+ ]
+}
