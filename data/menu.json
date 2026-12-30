@@ -94,7 +94,7 @@
     {
      "name": "Currywurst XL 160 g",
      "preis": 650,
-     "text": "",
+     "text": "Die große Currywurst nach eigenem Rezept, mit Currysauce.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "AFGLMO"
@@ -102,7 +102,7 @@
     {
      "name": "Currywurst XL Spezial",
      "preis": 700,
-     "text": "",
+     "text": "Die große Currywurst in unserer Spezial-Variante.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "ACFGLMO"
@@ -110,7 +110,7 @@
     {
      "name": "Bratwurst",
      "preis": 300,
-     "text": "",
+     "text": "Klassische Bratwurst vom Grill.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "AFGLMO"
@@ -126,7 +126,7 @@
     {
      "name": "Brat Hot Dog",
      "preis": 400,
-     "text": "",
+     "text": "Bratwurst im Hot-Dog-Brötchen.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "ACFGLMNO"
@@ -134,7 +134,7 @@
     {
      "name": "Frikadelle",
      "preis": 350,
-     "text": "",
+     "text": "Herzhafte Frikadelle, einzeln.",
      "vegetarisch": false,
      "foto": "",
      "allergene": "ACFGLM"
