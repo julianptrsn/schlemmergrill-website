@@ -621,8 +621,8 @@
   }
  ],
  "menues": {
-  "Mini-Menü": 350,
-  "Maxi-Menü": 500
+  "Mini-Menü": 450,
+  "Maxi-Menü": 600
  },
  "allergen_legende": {
   "A": "Glutenhaltiges Getreide",
