@@ -98,3 +98,7 @@ for k in DATA["kategorien"]:
 tpl = (ROOT / "llms.tpl.txt").read_text(encoding="utf-8")
 (ROOT / "llms.txt").write_text(tpl.replace("{{KARTE}}", "\n".join(lines).strip()), encoding="utf-8")
 print("index.html und llms.txt aktualisiert:", sum(len(k["gerichte"]) for k in DATA["kategorien"]), "Gerichte")
+
+# Speisekarte als PDF (speisekarte.pdf)
+import subprocess, sys
+subprocess.run([sys.executable, str(ROOT / "speisekarte_pdf.py")], check=True)

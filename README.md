@@ -22,3 +22,6 @@ In `index.html`: `STD` (normale Zeiten), `SPECIAL` (Sonderzeiten je Datum), `NOT
    und für `www` einen CNAME auf `julianptrsn.github.io.`.
    MX-Einträge (E-Mail) nicht ändern.
 3. In GitHub unter Settings → Pages „Enforce HTTPS“ einschalten, sobald möglich.
+
+## Speisekarte als PDF
+`python3 build.py` erzeugt zusätzlich `speisekarte.pdf` (A4, zwei Seiten) über `speisekarte_pdf.py` aus `data/menu.json`. Benötigt: `pip install weasyprint qrcode`. Der QR-Code führt zur Online-Bestellung (GloriaFood). Logo: `img/logo-quer.svg`.
