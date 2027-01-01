@@ -72,7 +72,7 @@
     {
      "name": "Kids Burger",
      "preis": 500,
-     "text": "Ein Patty mit Käse. Die kleine Portion für Kinder.",
+     "text": "Ein Patty mit Käse, Ketchup und Salat.",
      "vegetarisch": false,
      "foto": "kids-burger",
      "allergene": "ACFGLMNO"
