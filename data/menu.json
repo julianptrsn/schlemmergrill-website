@@ -18,7 +18,7 @@
      "preis": 800,
      "text": "Zwei Pattys, doppelt Käse, Jalapeños und Chili-Cheese-Sauce.",
      "vegetarisch": false,
-     "foto": "",
+     "foto": "chili-cheese-burger",
      "allergene": "ACFGLMNO"
     },
     {
@@ -74,7 +74,7 @@
      "preis": 500,
      "text": "Ein Patty mit Käse. Die kleine Portion für Kinder.",
      "vegetarisch": false,
-     "foto": "",
+     "foto": "kids-burger",
      "allergene": "ACFGLMNO"
     }
    ]
@@ -660,6 +660,16 @@
    "name": "Cheeseburger",
    "preis": 700,
    "foto": "cheeseburger"
+  },
+  {
+   "name": "Chili-Cheese Burger",
+   "preis": 800,
+   "foto": "chili-cheese-burger"
+  },
+  {
+   "name": "Kids Burger",
+   "preis": 500,
+   "foto": "kids-burger"
   },
   {
    "name": "Texasburger",
